@@ -9,7 +9,7 @@ WORKDIR /app
 
 # Install CPU-only PyTorch first to avoid downloading massive CUDA packages
 RUN pip install --no-cache-dir \
-    torch --index-url https://pytorch.org && \
+    torch --index-url https://download.pytorch.org/whl/cpu && \
     pip install --no-cache-dir \
     transformers scipy numpy fastapi "uvicorn[standard]"
 
